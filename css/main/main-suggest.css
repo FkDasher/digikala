@@ -1,0 +1,96 @@
+.main-suggest {
+  width: 100%;
+  height: 240px;
+  .main-suggest-body {
+    margin: 20px 0px;
+
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+
+    .main-suggest-body-input {
+      display: flex;
+      justify-content: center;
+      flex-direction: row;
+
+      width: 85%;
+      height: 100%;
+
+      .main-suggest-img-1 {
+        width: 25%;
+        height: 100%;
+
+        img {
+          width: 322px;
+          border-radius: 25px;
+        }
+      }
+
+      .main-suggest-img-2 {
+        width: 25%;
+        height: 100%;
+        margin-right: 10px;
+
+        img {
+          width: 322px;
+          border-radius: 25px;
+        }
+      }
+    }
+  }
+}
+.main-banner {
+  margin-top: 20px;
+
+  width: 100%;
+  height: 110px;
+  display: flex;
+  justify-content: center;
+  .main-banner-body {
+    width: 85%;
+    height: 100%;
+    img {
+      border-radius: 15px;
+      width: 100%;
+    }
+  }
+}
+
+.main-suggest-two {
+  margin-top: 50px;
+  margin-bottom: 30px;
+  width: 100%;
+  height: 264px; 
+}
+
+.main-suggest-two .main-suggest-body-two {
+  margin: 20px 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.main-suggest-two .main-suggest-body-input-two {
+  width: 85%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; 
+  gap: 20px;
+}
+
+.main-suggest-two .main-suggest-body-input-two .img-11,
+.main-suggest-two .main-suggest-body-input-two .img-122 {
+  width: 660px;
+  height: 264px;          
+  object-fit: cover;          
+  border-radius: 8px;       
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+}
+
+
+.main-suggest-two .main-suggest-body-input-two {
+  align-items: center; 
+}

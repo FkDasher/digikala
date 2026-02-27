@@ -1,0 +1,44 @@
+.main-category {
+  width: 100%;
+  height: 170px;
+
+  .main-all-category {
+    display: flex;
+    flex-direction: row;
+    width: 85%;
+    height: 100%;
+
+    margin: 0px auto;
+    
+
+    .main-allcategory {
+ 
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: row;
+        margin-top: 15px;
+          gap: 20px;
+      .main-all-category-1 {
+        width: 10%;
+        height: 100%;
+
+        img {
+          display: block;
+          margin: 0px auto;
+          padding-top: 8px;
+
+          width: 52px;
+          height: 52px;
+          border-radius: 50px;
+        }
+        span {
+          display: block;
+          margin: 0px auto;
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}
+

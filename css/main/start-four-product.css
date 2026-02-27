@@ -1,0 +1,314 @@
+.start-four-product {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 415px;
+  .four-product-body {
+    display: flex;
+    justify-content: center;
+    width: 85%;
+    height: 100%;
+
+    .four-product-body-part-1 {
+      width: 25%;
+      height: 100%;
+      box-sizing: border-box;
+      border: 1px solid rgba(0, 0, 0, 0.3);
+      /* border-right: 1px solid rgba(0, 0, 0, 0.3); */
+      border-top-right-radius: 10px;
+      /* border-left: 1px solid rgba(0, 0, 0, 0.3); */
+      border-bottom-right-radius: 10px;
+
+      .four-product-body-title {
+        border-top-right-radius: 10px;
+
+        width: 100%;
+        height: 15%;
+
+        h4 {
+          margin-top: 5px;
+          margin-right: 10px;
+        }
+        p {
+          font-size: 11px;
+          color: #81858b;
+          margin-right: 15px;
+          margin-top: 5px;
+        }
+      }
+      /* .four-product-body-img1 {
+        width: 100%;
+        height: 75%;
+        background-color: brown;
+        img{
+            width: 129.93px;
+            height: 129.93px;
+            margin: 0 px;
+            padding: 0 px;
+            gap: 0 px;
+
+        }
+      } */
+
+      .four-product-body-img1 {
+        width: 100%;
+        height: 75%;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 0;
+
+        padding: 0;
+        margin: 0;
+        font-size: 0;
+      }
+
+      .four-product-body-img1 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        margin: 0;
+        padding: 0;
+        border: none;
+      }
+      .four-product-body-a {
+        width: 100%;
+
+        height: 10%;
+        a {
+           margin-right: 120px;
+          text-decoration: none;
+          color: #19bfd3;
+        }
+      }
+    }
+    .four-product-body-part-2 {
+      width: 25%;
+      height: 100%;
+      box-sizing: border-box;
+      border: 1px solid rgba(0, 0, 0, 0.3);
+
+      .four-product-body-title {
+        border-top-right-radius: 10px;
+
+        width: 100%;
+        height: 15%;
+
+        h4 {
+          margin-top: 5px;
+          margin-right: 10px;
+        }
+        p {
+          font-size: 11px;
+          color: #81858b;
+          margin-right: 15px;
+          margin-top: 5px;
+        }
+      }
+      /* .four-product-body-img1 {
+        width: 100%;
+        height: 75%;
+        background-color: brown;
+        img{
+            width: 129.93px;
+            height: 129.93px;
+            margin: 0 px;
+            padding: 0 px;
+            gap: 0 px;
+
+        }
+      } */
+
+      .four-product-body-img1 {
+        width: 100%;
+        height: 75%;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 0;
+
+        padding: 0;
+        margin: 0;
+        font-size: 0;
+      }
+
+      .four-product-body-img1 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        margin: 0;
+        padding: 0;
+        border: none;
+      }
+      .four-product-body-a {
+        width: 100%;
+
+        height: 10%;
+        a {
+           margin-right: 120px;
+          text-decoration: none;
+          color: #19bfd3;
+        }
+      }
+    }
+    .four-product-body-part-3 {
+         width: 25%;
+      height: 100%;
+      box-sizing: border-box;
+      border: 1px solid rgba(0, 0, 0, 0.3);
+
+      .four-product-body-title {
+        border-top-right-radius: 10px;
+
+        width: 100%;
+        height: 15%;
+
+        h4 {
+          margin-top: 5px;
+          margin-right: 10px;
+        }
+        p {
+          font-size: 11px;
+          color: #81858b;
+          margin-right: 15px;
+          margin-top: 5px;
+        }
+      }
+      /* .four-product-body-img1 {
+        width: 100%;
+        height: 75%;
+        background-color: brown;
+        img{
+            width: 129.93px;
+            height: 129.93px;
+            margin: 0 px;
+            padding: 0 px;
+            gap: 0 px;
+
+        }
+      } */
+
+      .four-product-body-img1 {
+        width: 100%;
+        height: 75%;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 0;
+
+        padding: 0;
+        margin: 0;
+        font-size: 0;
+      }
+
+      .four-product-body-img1 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        margin: 0;
+        padding: 0;
+        border: none;
+      }
+      .four-product-body-a {
+        width: 100%;
+
+        height: 10%;
+        a {
+           margin-right: 120px;
+          text-decoration: none;
+          color: #19bfd3;
+        }
+      }
+    }
+    .four-product-body-part-4 {
+      width: 25%;
+      height: 100%;
+      box-sizing: border-box;
+      border: 1px solid rgba(0, 0, 0, 0.3);
+      /* border-right: 1px solid rgba(0, 0, 0, 0.3); */
+      border-top-left-radius: 10px;
+      /* border-left: 1px solid rgba(0, 0, 0, 0.3); */
+      border-bottom-left-radius: 10px;
+
+      .four-product-body-title {
+        border-top-right-radius: 10px;
+
+        width: 100%;
+        height: 15%;
+
+        h4 {
+          margin-top: 5px;
+          margin-right: 10px;
+        }
+        p {
+          font-size: 11px;
+          color: #81858b;
+          margin-right: 15px;
+          margin-top: 5px;
+        }
+      }
+      /* .four-product-body-img1 {
+        width: 100%;
+        height: 75%;
+        background-color: brown;
+        img{
+            width: 129.93px;
+            height: 129.93px;
+            margin: 0 px;
+            padding: 0 px;
+            gap: 0 px;
+
+        }
+      } */
+
+      .four-product-body-img1 {
+        width: 100%;
+        height: 75%;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 0;
+
+        padding: 0;
+        margin: 0;
+        font-size: 0;
+      }
+
+      .four-product-body-img1 img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        margin: 0;
+        padding: 0;
+        border: none;
+      }
+      .four-product-body-a {
+        width: 100%;
+
+        height: 10%;
+        a {
+           margin-right: 120px;
+          text-decoration: none;
+          color: #19bfd3;
+        }
+      }
+    }
+  }
+}
+
+.dd {
+  width: 500px;
+  height: 500px;
+  margin: 100px auto;
+  background-color: yellow;
+  box-sizing: border-box;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+}

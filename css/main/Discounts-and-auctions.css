@@ -1,0 +1,363 @@
+.Discounts-and-auctions {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  width: 100%;
+  height: 790px;
+  display: flex;
+  justify-content: center;
+  .Discounts-and-auctions-body {
+    width: 85%;
+    height: 100%;
+    box-sizing: border-box;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 20px ;
+
+    .Discounts-and-auctions-title {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      height: 10%;
+
+      img {
+        width: 24px;
+        height: 24px;
+        margin-top: 24px;
+      }
+      h2 {
+        font-size: 22px;
+        margin-right: 6px;
+        margin-top: 20px;
+      }
+    }
+    .Discounts-and-auctions-body-slide {
+      width: 100%;
+      height: 90%;
+
+      display: flex;
+      flex-direction: row;
+      .Discounts-and-auctions-body-slider1 {
+        width: 25%;
+        height: 100%;
+
+        .daa-body-silder-kid1 {
+          padding: 10px;
+          width: 100%;
+          height: 33.33333333333333%;
+          box-sizing: border-box;
+          border-left: 1px solid rgba(0, 0, 0, 0.3);
+          border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+
+          img {
+            width: 150px;
+            height: 150px;
+            margin-right: 70px;
+          }
+          .daa-body-silder-kid-Description {
+            width: 100%;
+            height: 10%;
+
+            display: flex;
+
+            .daa-body-silder-kid-Description-off {
+              margin-top: 3px;
+
+              width: 20%;
+              height: 100%;
+              span {
+                padding: 0px 4px;
+                color: white;
+                background-color: red;
+                box-sizing: border-box;
+                border-radius: 25px;
+              }
+            }
+            .daa-body-silder-kid-Description-price {
+              display: flex;
+              justify-content: flex-end;
+              width: 80%;
+              height: 100%;
+
+              img {
+                width: 16px;
+                height: 16px;
+                margin-top: 5px;
+                margin-right: 4px;
+              }
+            }
+            /* .daa-body-silder-kid-Description-price-off{
+              width: 100px;
+              height: 10%;
+              background-color: palegoldenrod;
+            } */
+          }
+
+          .daa-body-silder-kid-Description-price-off {
+            width: 100px;
+            height: 10%;
+            margin-right: 182px;
+            display: flex;
+            justify-content: flex-end;
+
+            span {
+              font-size: 13px;
+              text-decoration: line-through;
+              color: #c0c2c5;
+            }
+          }
+          .daa-body-silder-kid-Description-price-off-2 {
+            width: 100px;
+            height: 10%;
+            margin-right: 182px;
+            display: flex;
+            justify-content: flex-end;
+
+            span {
+              font-size: 13px;
+              text-decoration: line-through;
+              color: #c0c2c5;
+            }
+          }
+        }
+        .daa-body-silder-kid2 {
+          padding: 10px;
+          width: 100%;
+          height: 33.33333333333333%;
+          box-sizing: border-box;
+          border-left: 1px solid rgba(0, 0, 0, 0.3);
+
+          img {
+            width: 150px;
+            height: 150px;
+            margin-right: 70px;
+          }
+          .daa-body-silder-kid-Description {
+            width: 100%;
+            height: 10%;
+
+            display: flex;
+
+            .daa-body-silder-kid-Description-off {
+              margin-top: 3px;
+
+              width: 20%;
+              height: 100%;
+              span {
+                padding: 0px 4px;
+                color: white;
+                background-color: red;
+                box-sizing: border-box;
+                border-radius: 25px;
+              }
+            }
+            .daa-body-silder-kid-Description-price {
+              display: flex;
+              justify-content: flex-end;
+              width: 80%;
+              height: 100%;
+
+              img {
+                width: 16px;
+                height: 16px;
+                margin-top: 5px;
+                margin-right: 4px;
+              }
+            }
+            /* .daa-body-silder-kid-Description-price-off{
+              width: 100px;
+              height: 10%;
+              background-color: palegoldenrod;
+            } */
+          }
+
+          .daa-body-silder-kid-Description-price-off {
+            width: 100px;
+            height: 10%;
+            margin-right: 182px;
+            display: flex;
+            justify-content: flex-end;
+
+            span {
+              font-size: 13px;
+              text-decoration: line-through;
+              color: #c0c2c5;
+            }
+          }
+          .daa-body-silder-kid-Description-price-off-2 {
+            width: 100px;
+            height: 10%;
+            margin-right: 182px;
+            display: flex;
+            justify-content: flex-end;
+
+            span {
+              font-size: 13px;
+              text-decoration: line-through;
+              color: #c0c2c5;
+            }
+          }
+        }
+      }
+      .Discounts-and-auctions-body-slider2 {
+        width: 25%;
+        height: 100%;
+
+        .daa-body-silder-kid1 {
+          padding: 10px;
+          width: 100%;
+          height: 33.33333333333333%;
+          box-sizing: border-box;
+
+          border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+
+          img {
+            width: 150px;
+            height: 150px;
+            margin-right: 70px;
+          }
+          .daa-body-silder-kid-Description {
+            width: 100%;
+            height: 10%;
+
+            display: flex;
+
+            .daa-body-silder-kid-Description-off {
+              margin-top: 3px;
+
+              width: 20%;
+              height: 100%;
+              span {
+                padding: 0px 4px;
+                color: white;
+                background-color: red;
+                box-sizing: border-box;
+                border-radius: 25px;
+              }
+            }
+            .daa-body-silder-kid-Description-price {
+              display: flex;
+              justify-content: flex-end;
+              width: 80%;
+              height: 100%;
+
+              img {
+                width: 16px;
+                height: 16px;
+                margin-top: 5px;
+                margin-right: 4px;
+              }
+            }
+            /* .daa-body-silder-kid-Description-price-off{
+              width: 100px;
+              height: 10%;
+              background-color: palegoldenrod;
+            } */
+          }
+
+          .daa-body-silder-kid-Description-price-off {
+            width: 100px;
+            height: 10%;
+            margin-right: 182px;
+            display: flex;
+            justify-content: flex-end;
+
+            span {
+              font-size: 13px;
+              text-decoration: line-through;
+              color: #c0c2c5;
+            }
+          }
+          .daa-body-silder-kid-Description-price-off-2 {
+            width: 100px;
+            height: 10%;
+            margin-right: 182px;
+            display: flex;
+            justify-content: flex-end;
+
+            span {
+              font-size: 13px;
+              text-decoration: line-through;
+              color: #c0c2c5;
+            }
+          }
+        }
+        .daa-body-silder-kid2 {
+          padding: 10px;
+          width: 100%;
+          height: 33.33333333333333%;
+          box-sizing: border-box;
+       
+          img {
+            width: 150px;
+            height: 150px;
+            margin-right: 70px;
+          }
+          .daa-body-silder-kid-Description {
+            width: 100%;
+            height: 10%;
+
+            display: flex;
+
+            .daa-body-silder-kid-Description-off {
+              margin-top: 3px;
+
+              width: 20%;
+              height: 100%;
+              span {
+                padding: 0px 4px;
+                color: white;
+                background-color: red;
+                box-sizing: border-box;
+                border-radius: 25px;
+              }
+            }
+            .daa-body-silder-kid-Description-price {
+              display: flex;
+              justify-content: flex-end;
+              width: 80%;
+              height: 100%;
+
+              img {
+                width: 16px;
+                height: 16px;
+                margin-top: 5px;
+                margin-right: 4px;
+              }
+            }
+            /* .daa-body-silder-kid-Description-price-off{
+              width: 100px;
+              height: 10%;
+              background-color: palegoldenrod;
+            } */
+          }
+
+          .daa-body-silder-kid-Description-price-off {
+            width: 100px;
+            height: 10%;
+            margin-right: 182px;
+            display: flex;
+            justify-content: flex-end;
+
+            span {
+              font-size: 13px;
+              text-decoration: line-through;
+              color: #c0c2c5;
+            }
+          }
+          .daa-body-silder-kid-Description-price-off-2 {
+            width: 100px;
+            height: 10%;
+            margin-right: 182px;
+            display: flex;
+            justify-content: flex-end;
+
+            span {
+              font-size: 13px;
+              text-decoration: line-through;
+              color: #c0c2c5;
+            }
+          }
+        }
+      }
+    }
+  }
+}

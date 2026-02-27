@@ -1,0 +1,125 @@
+.main-buy-suggest {
+  width: 100%;
+  height: 464px;
+  display: flex;
+  justify-content: center;
+
+  .main-buy-suggest-body {
+    width: 85%;
+    height: 100%;
+    margin-top: 30px;
+
+    .main-buy-suggest-body-input {
+      display: flex;
+
+      flex-direction: column;
+
+      width: 100%;
+
+      height: 100%;
+      .main-buy-suggest-title {
+        width: 100%;
+        height: 20%;
+
+        h2 {
+          font-size: 22px;
+          margin: 20px 0px;
+          margin-right: 550px;
+        }
+      }
+
+      .main-buy-suggest-body-switch {
+        width: 100%;
+        height: 80%;
+       
+
+        .swiper {
+          width: 100%;
+          height: 100%;
+        }
+
+        .swiper-slide {
+          text-align: center;
+          font-size: 18px;
+       
+          display: flex;
+          justify-content: center;
+          align-items: center;
+
+          .buy-suggest-swiper-body-slide {
+            width: 100%;
+            height: 100%;
+            /* .buy-suggest-swiper-body-slide-part1{
+                 width: 100%;
+                 height: 50%;
+                 background-color: red;
+                   img{
+                 width: 100px;
+                height: 100px;
+                }
+
+              
+            }
+            .buy-suggest-swiper-body-slide-part2{
+                width: 100%;
+                height: 50%;
+                img{
+                 width: 100px;
+                height: 100px;
+                }
+
+                    background-color: rgb(163, 8, 215);
+            } */
+
+      
+            .buy-suggest-swiper-body-slide-part1,
+            .buy-suggest-swiper-body-slide-part2 {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 12px; 
+              padding: 20px;
+              text-align: center;
+            }
+ 
+            .buy-suggest-swiper-body-slide-part1 img,
+            .buy-suggest-swiper-body-slide-part2 img {
+              width: 100px !important;
+              height: 100px !important;
+              border-radius: 50%; 
+              object-fit: cover; 
+              border: 4px solid #ffffff;  
+              background: #ffffff; 
+              box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);  
+              transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+
+        
+            .buy-suggest-swiper-body-slide-part1 img:hover,
+            .buy-suggest-swiper-body-slide-part2 img:hover {
+              transform: scale(1.08);
+              box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+            }
+
+        
+            .buy-suggest-swiper-body-slide-part1 p,
+            .buy-suggest-swiper-body-slide-part2 p {
+              margin: 0;
+              font-size: 14px;
+              font-weight: 500;
+              color: #333333;
+            }
+          }
+        }
+
+        .swiper-slide img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+  }
+}
